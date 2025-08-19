@@ -7,7 +7,7 @@ export default function App() {
 
   const askQuestion = async () => {
     if (!question) return;
-    const res = await fetch("http://localhost:4000/ask", {
+    const res = await fetch("https://rag-askproglang.onrender.com/ask", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ question }),
